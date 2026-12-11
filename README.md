@@ -12,5 +12,6 @@ Biomedical Engineering and Molecular Biosciences student at Arizona State Univer
 - **[orchestrator](https://github.com/tanushvarma/orchestrator)**: a local-first hub that runs Claude Code, Codex, Cursor and Gemini agents across repos, with isolated worktree workers, cross-model reviews and context-budget handoffs.
 - **[command-deck](https://github.com/tanushvarma/command-deck)**: a mobile-first PWA and local daemon for monitoring and steering coding agents over Tailscale.
 - **[diffgate](https://github.com/tanushvarma/diffgate)**: a pre-edit review gate that lets you approve, deny or amend AI agents' file edits from a tmux TUI before they reach disk.
+- **[agent-terminal](https://github.com/tanushvarma/agent-terminal)**: the tmux + WezTerm + Neovim workstation that ties it together, with per-pane context-budget meters for each running agent, cross-tab notifications and a one-key 7-window agent workspace.
 
-**Stack:** Python, TypeScript, Streamlit, Textual, React
+**Stack:** Python, TypeScript, Lua, Streamlit, Textual, React, tmux, Neovim
